@@ -1,6 +1,6 @@
 cask "nocx" do
-  version "0.9.0"
-  sha256 "8b3992f9b084958565eb555f8a23074a27070082a792cfd1565f6438677fc71c"
+  version "0.9.1"
+  sha256 "0b92417b04cc25c12c0244d714577eedb40e8fc267dc2854aea93bc654d77e75"
 
   url "https://github.com/shady2k/nocx/releases/download/v#{version}/nocx-#{version}-darwin-universal.zip"
   name "nocx"
